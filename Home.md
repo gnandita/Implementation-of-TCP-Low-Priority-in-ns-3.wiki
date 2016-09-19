@@ -1,4 +1,4 @@
-# Welcome to the wiki of Assignment #FP3 in CS822
+# This is a wiki for Assignment #FP3 in CS822
 
 ## Weekly progress
 
