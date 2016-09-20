@@ -4,5 +4,5 @@
 
 ### Week 1 (September 15 - 21, 2016)
 
-- Completed the setting up a github repo for this project.
+- Completed setting up a github repo for this project.
 - Consulted the course instructor to get started with the understanding of TCP-LP.
