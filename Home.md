@@ -12,4 +12,4 @@
 
 ### Week 2 (September 22 - 28, 2016)
 
--Configured and compiled ns-3.25.
+- Configured and compiled ns-3.25.
