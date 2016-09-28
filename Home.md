@@ -10,6 +10,6 @@
 - Updated the local repository with ns-3 source code.
 - Synchronised the remote github repository with the local repository.
 
-### Week 1 (September 15 - 21, 2016)
+### Week 2 (September 22 - 28, 2016)
 
 -Configured and compiled ns-3.25.
