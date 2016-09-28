@@ -18,6 +18,6 @@
 - Summary of TCP-LP:
   - TCP-LP uses additional bandwidth which is not utilised by TCP Flows.
   - It detects the congestion earlier than TCP by using one-way packet delays.
-  - Once congestion is identified,it drops its congestion window by half and starts the inference timer during which the congestion window is neither increased nor reduced.
+  - Once congestion is identified,it drops its congestion window by half and starts the inference timer during which the congestion window is neither increased nor decreased.
   - If it identifies congestion during the interval,it reduces the congestion window to 1 and resets the timer.
   - Else if the interval timer expires,it goes to Additive Increase phase. 
