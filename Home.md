@@ -21,3 +21,14 @@
   - Once congestion is identified, it drops its congestion window by half and starts the inference timer during which the congestion window is neither increased nor decreased.
   - If congestion is identified during the inference phase, it reduces the congestion window to 1 and resets the timer.
   - Else if the inference timer expires, it goes to Additive Increase phase. 
+
+### Week 3 (September 29 - October 5, 2016)
+
+- Compared the implementation of High Speed TCP in ns-2 and ns-3 as a reference to get an idea on how to go about mapping the ns-2 code to ns-3.
+- Tried to understand the implementation of TCP-LP in ns-2, mapping with the algorithm presented in the paper.
+- Consulted the course instructor for clarification of doubts in ns-2 code.
+- We were able to map the following in ns-2 code with the paper:
+  - Calculation of smoothed one-way packet delay.
+  - Finding minimum and maximum one-way packet delay.
+  - Identification of congestion and entrance to the inference phase.
+  - Invoking Additive Increase of TCP Reno if not in the inference phase.
