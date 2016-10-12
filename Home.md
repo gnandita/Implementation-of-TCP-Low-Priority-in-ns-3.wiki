@@ -32,3 +32,12 @@
   - Finding minimum and maximum one-way packet delay.
   - Identification of congestion and entrance to the inference phase.
   - Invoking Additive Increase of TCP Reno if not in the inference phase.
+
+### Week 4 (October 6 - October 12, 2016)
+
+- Read about HZ and remote HZ parameters.
+- It is the timer interrupt frequency which indicates how frequently the system timer is reset or interrupted.
+- It is used in the calculation of one way packet delay using the sender and receiver timestamps as below:
+  - owd = receiver_timestamp*(1000/remote_hz) - sender_timestamp*(1000/hz).
+  - HZ indicates the timer frequency of the sender and remote HZ indicates the timer frequency of the receiver.
+  - The remote HZ is estimated and then updated.		    
