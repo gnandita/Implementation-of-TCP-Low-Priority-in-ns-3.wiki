@@ -40,4 +40,11 @@
 - It is used in the calculation of one way packet delay using the sender and receiver timestamps as below:
   - owd = receiver_timestamp*(1000/remote_hz) - sender_timestamp*(1000/hz).
   - HZ indicates the timer frequency of the sender and remote HZ indicates the timer frequency of the receiver.
-  - The remote HZ is estimated and then updated.		    
+  - The remote HZ is estimated and then updated.	
+
+### Week 5 (October 13 - October 19, 2016)
+
+- Consulted the course instructor on the implementation of TCP-LP in ns-3.
+- Created TCP-LP class and defined member variables required for TCP-LP in the header file tcp-lp.h.
+- Implemented the constructors, destructor and some common methods like  GetTypeId(), Fork(), GetName() in tcp-lp.cc in ns-3. 
+- Implemented CongestionAvoidance() in tcp-lp.cc of ns-3 referring to tcp-lp.c of ns-2.
