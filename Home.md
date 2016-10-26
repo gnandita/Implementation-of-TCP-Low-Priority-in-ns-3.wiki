@@ -49,3 +49,10 @@
 - Implemented the constructors, destructor and some common methods like  GetTypeId(), Fork(), GetName() in tcp-lp.cc in ns-3. 
 - Implemented CongestionAvoidance() in tcp-lp.cc of ns-3 referring to tcp-lp.c of ns-2.
 - Pushed the above changes to the github repository.
+
+### Week 6 (October 20 - October 26, 2016)
+
+- Implemented the remaining methods OwdCalculator, PktsAcked, RttSample in tcp-lp.cc of ns-3.
+- Resolved the issues raised for cleaning the repository and difference in the behaviour of m_cWnd by multiplying m_cWnd with m_segmentSize.
+- Ran check-style.py to format the new files according to the ns-3 coding standards.
+- Pushed the code to github repository for review.
