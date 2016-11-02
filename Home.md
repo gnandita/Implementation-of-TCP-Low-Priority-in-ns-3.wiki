@@ -56,3 +56,10 @@
 - Resolved the issues raised for cleaning the repository and difference in the behaviour of m_cWnd by multiplying m_cWnd with m_segmentSize.
 - Ran check-style.py to format the new files according to the ns-3 coding standards.
 - Pushed the code to github repository for review.
+
+### Week 7 (October 27 - November 2, 2016)
+
+- Added documentation for TCP-LP to tcp.rst.
+- Extended tcp-variants-compare.cc to provide support for TCP-LP.
+- Addressed the issue raised regarding ns-3 coding guidelines.
+- Working on test suite for TCP-LP.
