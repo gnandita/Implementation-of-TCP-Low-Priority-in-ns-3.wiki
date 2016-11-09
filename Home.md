@@ -63,3 +63,11 @@
 - Extended tcp-variants-compare.cc to provide support for TCP-LP.
 - Addressed the issue raised regarding ns-3 coding guidelines.
 - Working on test suite for TCP-LP.
+
+### Week 8 (November 3 - 9, 2016)
+
+- Referred the test suite of TcpLedbat-test.cc to understand on the implementation of test suite for TcpLp.
+- Tried to implement the methods IncrementTest and DecrementTest in Tcplp-test.cc.
+- When TcpLp is not within inference, it goes to Additive Increase phase and this is tested in IncrementTest.
+- When congestion is indicated for the first time, TcpLp goes to inference phase, congestion window is reduced to half and the inference timer is set. During this inference phase, if congestion is again detected, then congestion window is set to 1 and the inference timer is reset. This is being tested in DecrementTest.
+ 
