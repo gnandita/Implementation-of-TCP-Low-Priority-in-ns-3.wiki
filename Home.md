@@ -71,3 +71,11 @@
 - When TcpLp is not within inference, it goes to Additive Increase phase and this is tested in IncrementTest.
 - When congestion is indicated for the first time, TcpLp goes to inference phase, congestion window is reduced to half and the inference timer is set. During this inference phase, if congestion is again detected, then congestion window is set to 1 and the inference timer is reset. This is being tested in DecrementTest.
  
+### Week 9 (November 4 - 19, 2016)
+
+- Implemented TcpLp Testsuite to verify the three test cases:
+  - Comparison of TcpLp to TcpNewReno when TcpLp is not in inference phase.
+  - When owd exceeds threshold for the first time, TcpLp goes into inference phase and the cwnd is decremented by half.
+  - When owd exceeds threshold in the inference phase, TcpLp reduces the cwnd to 1.
+- TcpLp was working as expected in the above testcases.
+- Pushed the code to github repository.
