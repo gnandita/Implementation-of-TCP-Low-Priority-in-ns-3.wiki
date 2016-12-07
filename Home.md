@@ -79,3 +79,20 @@
   - When owd exceeds threshold in the inference phase, TcpLp reduces the cwnd to 1.
 - TcpLp was working as expected in the above testcases.
 - Pushed the code to github repository.
+- Successfully completed our project.
+
+## Summary
+
+Successfully completed the implementation of TCP-LP in ns-3.
+
+### List of files modified:
+
+- `examples/tcp/tcp-variants-comparison.cc`
+- `src/internet/wscript`
+- `src/internet/doc/tcp.rst`
+
+### List of files newly added:
+
+- `src/internet/model/tcp-lp.cc`
+- `src/internet/model/tcp-lp.h`
+- 
